@@ -6,7 +6,7 @@ Early versions of addons for [PolyKit](https://github.com/AL-Sayed1/polykit). Th
 
 You need PolyKit 4.4.0 or newer.
 
-1. Open **Settings > Addons**, press **Open Addon Store**, then **Repositories** and **Add Repository**.
+1. Press **Addons** at the bottom of the sidebar, then **Repositories** and **Add Repository**.
 2. Paste `https://github.com/AL-Sayed1/polykit-previews` and press **Add Repository**.
 3. Press **Get** on the addon you want to try.
 
