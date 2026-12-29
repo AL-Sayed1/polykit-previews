@@ -2,5 +2,7 @@
   "format": 1,
   "name": "PolyKit Previews",
   "repository": "AL-Sayed1/polykit-previews",
-  "repositories": []
+  "repositories": [
+    "https://raw.githubusercontent.com/AL-Sayed1/polykit-sync-addon/main/addons.json"
+  ]
 }
